@@ -1,0 +1,14 @@
+{
+  "id_tps": "TPS-001",
+  "algoritma": {
+    "enkripsi_data": "AES-256-CBC (PKCS7)",
+    "enkripsi_kunci": "RSA-2048 OAEP (SHA-256)",
+    "hash": "SHA-256",
+    "tanda_tangan": "RSA-2048 PSS (SHA-256)"
+  },
+  "kunci_aes_terenkripsi": "vD3bhx5blojzsmDHV6D+d7Hurb57pIaIKXy0PUPRe94YMeYpIRogF8XE4eDauiSGjv6yugaQ0H+vaASwRti5Bx+7K39xQo4wDXEOo3PBNgiY4qrkajJpLeNW/HXXcbo2h0sRKUNoI37oA15UBNwpTGYaKt10+2EHy4W24dpHkV1SwjKQ5DrYQl/LGRS9NcT6Za5DRMW9TuCVUVluYdvH65NGYfdl6+yFh90tQUzN0dIJdEz9bRWZBpQpFmfzDsSHptGzb4sfD4cXyjUm7f1tsqYW6XC2FXwG+fgUAFWg73vwab4AeFQGHee3pAoSE9tNMD7Z+1G1XUlgSmyWLrug+Q==",
+  "iv": "XAlQrJ/Pl/JckQg4RsZHGA==",
+  "data_terenkripsi": "lnZijIve8hPZc1gh4dSa9VD52Mx3ZfsVwPmJAYVuQYKuqX5diN5CS8TVnFR6q5JDeUGwyxr0RogHgHCmWRMpyLMCQysaVG1IYbxffaKGvKsxitwwfK04rccMrLJv+KNqDbLVlx+pIAlcYibwHmn5wmO96RLfzJ8dsis5uo7vN6/b6wUexFRwUF09h8qmyQSwgtl0pBQGxYSOwRj9zIoa8kW61tO4jyB9Xo7vzzuat8t5iaHE8o0GLYVmyE2jSfovijm4i9ZzimSlS0zI56m2J2bncSMZTE3EC1/oaw1mFvUXkQkx0tRB/Zs2LbzopOricqDxZG/rj/PUPx+LTkc3Nd6y1ME6rEOIB+O413oPshW6RaC6mxwPeNsNyK+vI9TZjPjDeiPznCwchEVOboAZxQ==",
+  "hash_sha256": "003979ee9c2931d0a8a62c4e2b3de91115c1f92bea6ea7e6e942e4429c374f31",
+  "tanda_tangan": "mdp8jmBJo35fj1Cc1KvQF9v43WXHjrqeXNTjoZhSimEyV/6Sjk7xRWjaoY4dtdE5K030GKSMMg6i3CRehut0mWra+51b7UH6fFzMwrEvKt5zetwgrhL1GfX9qFv8XylzEzDCKrDgmuuYyzxKpYRAWeoPjk+oLQB++30NKAH5eHdSHGVsN5uYe8MMTwy45TfQDgCGEvDcPinTP0rYlzDKW5o76phg1dbMoEILQQ4QE85O7dgRqSQSqcajjFQThnDe6ksa7QlWQUxz8OqDD8LjtJQD8zV/TPzffZHB2h97EFM3ERmPuQJfNrV+wMaFSw84/5AnWOB3XCDaPsk7L4pMEg=="
+}
